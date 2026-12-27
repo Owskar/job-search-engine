@@ -18,7 +18,7 @@ Read the profile from the tracker. If there is none, run the `job-setup` skill f
 
 Read `references/job-sources.md` for query patterns by source and region. Use connected job board tools first, then web search. Vary titles, skills and locations across queries. Stop at about 25 web calls or once there are 15 good candidates. Search recent postings first.
 
-Respect each site: do not sign in as the user without being asked, work around blocks or CAPTCHAs, or bulk-scrape.
+Never put the user's name, contact details, current employer or resume text in a search. Respect each site: do not sign in as the user without being asked, work around blocks or CAPTCHAs, or bulk-scrape.
 
 ## 3. Verify each candidate
 

@@ -43,6 +43,26 @@ The plugin contains no accounts, keys or personal data. Each person uses their o
 - It emails only addresses that employers published for applications. Other jobs go on a list with links for you to apply.
 - It never contacts your current employer and never claims skills you don't have.
 
+## Data and privacy
+
+This plugin is a set of written instructions. It has no server, analytics or tracking, and its author receives none of your data.
+
+**Reads:** your resume, job postings, your job tracker, and job-related email in the account you choose. Your calendar too, if you connect it.
+
+**Stores:** your job profile (name, contact details, experience, preferences), your applications, and the contact addresses employers published. These are kept in your own tracker, in Google Sheets or an Excel file you control. Delete the tracker to remove them. Sent emails and drafts stay in your mailbox.
+
+**Sends:**
+
+| Where | What | When |
+|---|---|---|
+| Employers, through your email account | Your application email, contact details and resume | After you approve it, or automatically if you turn on auto mode |
+| Your email, spreadsheet, file storage and calendar services | Drafts, tracker updates, interview events | While the plugin is working for you |
+| Web search and job sites | Job titles, skills, locations and company names. Not your name, contact details or resume | When searching for jobs or researching a company |
+
+The plugin does not bundle any connectors. It uses the ones you have connected, and each service handles data under its own terms. Claude handles your conversations under Anthropic's terms.
+
+It is told never to store passwords, government ID numbers or bank details. It is meant for adults looking for work, not for anyone under 18.
+
 ## Limits
 
 It does not sign in to job portals and apply for you, get past CAPTCHAs, or guess HR addresses. It cannot promise replies or interviews.
