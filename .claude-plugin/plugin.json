@@ -1,0 +1,18 @@
+{
+  "name": "job-search-engine",
+  "version": "0.1.0",
+  "description": "Finds jobs that match your profile, writes a tailored application email for each one, sends it to the address the employer published, and keeps a tracker of every application, reply, interview and offer.",
+  "author": {
+    "name": "Owskar Ganbawale",
+    "url": "https://owskar.com"
+  },
+  "keywords": [
+    "job-search",
+    "resume",
+    "applications",
+    "tracker",
+    "interview",
+    "career"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "owskar",
+  "owner": { "name": "Owskar Ganbawale", "url": "https://owskar.com" },
+  "plugins": [
+    {
+      "name": "job-search-engine",
+      "source": "./",
+      "description": "Finds jobs that match your profile, emails tailored applications to published HR addresses, and tracks every reply."
+    }
+  ]
+}
