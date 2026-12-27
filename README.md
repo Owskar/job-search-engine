@@ -61,7 +61,20 @@ This plugin is a set of written instructions. It has no server, analytics or tra
 
 The plugin does not bundle any connectors. It uses the ones you have connected, and each service handles data under its own terms. Claude handles your conversations under Anthropic's terms.
 
+Full policy: [PRIVACY.md](PRIVACY.md).
+
 It is told never to store passwords, government ID numbers or bank details. It is meant for adults looking for work, not for anyone under 18.
+
+## Troubleshooting
+
+- **Emails are saved but not sent:** your email connector may only save drafts. Open the draft and press send.
+- **It cannot find your tracker:** connect Google Sheets, or attach the Excel file again.
+- **Few jobs found:** add nearby cities or remote work, or more job titles.
+- **A scheduled run did nothing:** check that email and the tracker are still connected.
+
+## Help
+
+Questions and bugs: [open an issue](https://github.com/Owskar/job-search-engine/issues), without personal details. Security problems: see [SECURITY.md](SECURITY.md).
 
 ## Limits
 

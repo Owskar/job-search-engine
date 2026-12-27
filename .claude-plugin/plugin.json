@@ -1,6 +1,6 @@
 {
   "name": "job-search-engine",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Finds jobs that match your profile, writes a tailored application email for each one, sends it to the address the employer published, and keeps a tracker of every application, reply, interview and offer.",
   "author": {
     "name": "Owskar Ganbawale",

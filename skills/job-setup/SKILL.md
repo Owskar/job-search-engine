@@ -13,11 +13,11 @@ Build one profile and one tracker that every other skill in this plugin uses. Ke
 
 ## 1. Look for an existing setup
 
-Look for a tracker named "Job Search Tracker" in the connected folder, attached files and connected spreadsheet tool. If one exists, read its Profile tab and update that. Never create a second tracker.
+Look for a tracker named "Job Search Tracker" in the folder and spreadsheet tool the user chose for their job search. If one exists, read its Profile tab and update that. Never create a second tracker.
 
 ## 2. Read the resume
 
-If no resume is attached, ask for it. Extract: name, contact details, location, total years of experience, current employer, skills, links, and 4-8 proof points (work with a result or number). Copy facts exactly. Never raise a number, add a skill, or stretch dates.
+Use only the resume the user gives for this job search. If there is none, ask for it. Do not open unrelated files, or draw on memory or past chats. Extract: name, contact details, location, total years of experience, current employer, skills, links, and 4-8 proof points (work with a result or number). Copy facts exactly. Never raise a number, add a skill, or stretch dates.
 
 ## 3. Ask only what is missing
 
@@ -36,7 +36,7 @@ Default to `send_mode: review`: each application is shown to the user and sent a
 
 ## 5. Save the profile and create the tracker
 
-Use the fields in `assets/profile.example.json`. Leave unknown fields empty. Load the `job-tracker` skill and create the tracker with the profile in its Profile tab. Do not store passwords, government ID numbers or bank details.
+Show the user the profile first, say it will be saved in their own tracker, and save it only after they agree. Use the fields in `assets/profile.example.json`. Leave unknown fields empty. Load the `job-tracker` skill and create the tracker with the profile in its Profile tab. Do not store passwords, government ID numbers or bank details.
 
 ## 6. Check the tools
 
@@ -48,4 +48,4 @@ If something is missing, offer the connector if a tool for that is available, an
 
 ## 7. Finish
 
-Show the profile in a short list and ask the user to correct anything wrong, since every email relies on it. Then offer the first search.
+Confirm where the tracker is and that the user can edit or delete the profile there at any time. Then offer the first search.
