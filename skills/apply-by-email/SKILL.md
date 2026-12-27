@@ -40,13 +40,7 @@ If the resume needs to change for this role, load `tailor-resume`.
 
 ## 4. Check
 
-Write the email details to a JSON file and run:
-
-```bash
-python3 scripts/check_email.py --profile profile.json --email email.json
-```
-
-Include the last few application bodies as `previous_bodies` and today's count from the tracker as `sent_today`. Fix every blocker. Decide each warning. If Python is unavailable, go through the same points by hand: published address, one recipient, right company and role, no placeholders, true claims, resume attached, not a copy, under the daily limit.
+Save the draft, open it again, and go through `references/pre-send-checklist.md` line by line. Compare it with the last few applications so that no two read alike. Fix everything under "Must pass", and decide each point under "Think twice". Never skip the list, even in a batch: check each email on its own.
 
 ## 5. Send
 

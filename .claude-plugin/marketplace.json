@@ -1,6 +1,10 @@
 {
   "name": "owskar",
-  "owner": { "name": "Owskar Ganbawale", "url": "https://owskar.com" },
+  "description": "Claude plugins by Owskar Ganbawale",
+  "owner": {
+    "name": "Owskar Ganbawale",
+    "url": "https://owskar.com"
+  },
   "plugins": [
     {
       "name": "job-search-engine",

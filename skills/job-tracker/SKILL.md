@@ -27,22 +27,17 @@ Keep one tracker that is always true. The user edits it too, so read before writ
 | Portal log | Counts from job portal emails |
 | Profile | Settings from `job-setup` |
 
-Application status is one of: Draft, Waiting for reply, Reply received, Assessment, Interview, Offer, Rejected, Closed, Address failed.
+Read `references/tracker-format.md` before creating a tracker or adding to it. It has every column, allowed value and formula.
 
-## Excel commands
+## Working with the Excel file
 
-```bash
-python3 scripts/tracker.py init Job_Search_Tracker.xlsx --profile profile.json
-python3 scripts/tracker.py contacted FILE --company "Acme" --domain acme.com
-python3 scripts/tracker.py add FILE "Applications" --json-file row.json
-python3 scripts/tracker.py update FILE "Applications" --company "Acme" --role "Backend Engineer" --json '{"Status": "Interview"}'
-python3 scripts/tracker.py stats FILE
-python3 scripts/tracker.py profile-get FILE > profile.json
-```
+Use the spreadsheet skill or tools available in the session.
 
-`add` takes one object or a list, using the column names as keys, and skips rows already there. `update` finds the row by company and role (by `--task` and `--company` in To do) and refuses to move a finished application back to an earlier status. Use `--json-file` when text contains quotes. Run with `--help` for more.
-
-Before sending the file to the user, recalculate it with the spreadsheet skill if one is available, so previews show the counts.
+- **Create:** build all seven tabs from the format guide, with the profile in the Profile tab. Never overwrite a tracker that exists.
+- **Add:** look for the same company and role first, ignoring capitals and endings such as Ltd, Pvt or Inc. If it is there, update it.
+- **Update:** change only the cells that need it. Do not move a row at Interview, Offer, Rejected or Closed back to Draft or Waiting for reply unless the user asks.
+- **Check for earlier contact:** match the company name, and the domain of the address in Contact.
+- **Save:** recalculate so the counts show, keep the formulas and dropdowns, and update "Last updated".
 
 ## Rules
 
@@ -55,4 +50,4 @@ Before sending the file to the user, recalculate it with the spreadsheet skill i
 
 ## Answering status questions
 
-Run `stats` and lead with what needs action: deadlines first, then replies waiting, then applications quiet for 7 days or more. Give the reply rate only once at least 10 were sent. Below about 5% after 30 or more, suggest checking fit, resume and email rather than sending more.
+Count from the Applications and To do tabs, and lead with what needs action: deadlines first, then replies waiting, then applications quiet for 7 days or more. Give the reply rate only once at least 10 were sent. Below about 5% after 30 or more, suggest checking fit, resume and email rather than sending more.
